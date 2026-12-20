@@ -1,0 +1,8 @@
+# `almdui test` runs this against the web build and the native build:
+# each line is a step, views are found by their accessible labels
+# (docs/guide/testing.md).
+see "Count"
+tap "Count"
+see "1"
+tap "Count"
+see "2"

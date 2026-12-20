@@ -2,7 +2,7 @@ name: app
 on: [push, pull_request]
 jobs:
   app:
-    uses: almide-graphics/ceangal2/.github/workflows/app.yml@v0.2.0
+    uses: almide/almide-ui/.github/workflows/app.yml@main
     secrets: inherit
     with:
       click: Count
