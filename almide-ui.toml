@@ -1,0 +1,16 @@
+[app]
+id = "dev.almide.uihello"
+name = "Almide UI Hello"
+version = "0.1.0"
+build = 1
+entry = "src/main.almd"
+# icon = "icon.png"            # 1024 px; `almdui icons` makes every size from it
+icon_background = "#1A1B26"
+assets = []
+network = false
+
+[framework]
+# version = "0.3.0" once that release is out; until then CI builds with main
+
+[linux]
+id = "dev.almide.uihello"   # Flathub checks this domain (io.github.<you>.<app> works)
